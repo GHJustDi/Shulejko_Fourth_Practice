@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style-v2.css">
+    <link rel="icon" href="icon.png">
+    <script src="script.js"></script>
+    <script src="timer.js" defer></script>
+    <title>Таймер до Нового года!</title>
+</head>
+<body onload="setListeners();">
+    <div class="drop-menu" id="drop-menu" style="display: none;">
+        <ul>
+            <li onclick="setPattern(0);">Cookies</li>
+            <li onclick="setPattern(1);">Trees</li>
+            <li onclick="setPattern(2);">Snowflakes</li>
+        </ul>
+    </div>
+    <header class="change-theme">
+        <button class="snowfall-state" type="button" id="snow-icon">
+            <img src="snow.png" class="snow">
+        </button>
+        <h1>Таймер до Нового года</h1>
+        <img src="gift.png" class="icon-up">
+    </header>
+    <main>
+        <section class="main-section">
+            <h2>До нового года осталось...</h2>
+            <div class="timer-holder">
+                <p id="timer"></p>
+            </div>
+            <p id="description"></p>
+            <div class="butts-holder">
+                <button id="redgreen" class="change-theme" type="button">Red/Green</button>
+                <button class="change-theme" id="audio" type="button">Music play: ON</button>
+            </div>
+        </section>
+    </main>
+    <div aria-hidden="true">
+        <audio src="Frank Sinatra - Jingle Bells.mp3" type="audio/mp3" id="bells"></audio>
+        <!-- <audio src="jingle.mp3" type="audio/mp3" id="jingle"></audio> -->
+    </div>
+    <div aria-hidden="true"> <!-- decorative gifts infront. press -> sparcle sound -->
+        <img src="gift.png" id="" class="present left"  onclick="giftScript(20, 35);">
+        <img src="red.png" id="" class="present right" onclick="giftScript(-20, -35);">
+    </div>
+    <footer>
+        
+    </footer>
+</body>
+</html>
